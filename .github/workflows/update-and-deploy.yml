@@ -1,0 +1,97 @@
+name: Update BlueRegion Usage & Deploy Pages
+
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    # 每 2 小时自动拉取一次蓝区最新用量（错峰 17 分执行）
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      skip_fetch:
+        description: "仅重新部署页面（跳过拉取用量）"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-deploy"
+  cancel-in-progress: false
+
+jobs:
+  fetch-usage:
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && inputs.skip_fetch != true
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch BlueRegion usage snapshot
+        env:
+          BLUE_GATEWAY_BASE_URL: ${{ secrets.BLUE_GATEWAY_BASE_URL }}
+          BLUE_API_KEY: ${{ secrets.BLUE_API_KEY }}
+          DAILY_CREDIT_LIMIT: ${{ vars.DAILY_CREDIT_LIMIT }}
+          WEEKLY_CREDIT_LIMIT: ${{ vars.WEEKLY_CREDIT_LIMIT }}
+          MONTHLY_CREDIT_LIMIT: ${{ vars.MONTHLY_CREDIT_LIMIT }}
+          SHOW_CONSUMER_ID: ${{ vars.SHOW_CONSUMER_ID }}
+        run: |
+          if [ -z "$BLUE_GATEWAY_BASE_URL" ] || [ -z "$BLUE_API_KEY" ]; then
+            echo "::warning::未配置 BLUE_GATEWAY_BASE_URL 或 BLUE_API_KEY Secret，跳过本次用量拉取。请前往 Settings -> Secrets and variables -> Actions 配置。"
+            exit 0
+          fi
+          node scripts/fetch_usage.mjs
+
+      - name: Commit updated snapshot
+        run: |
+          if [ -n "$(git status --porcelain data/snapshot.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/snapshot.json
+            git commit -m "chore: update usage snapshot [skip ci]"
+            git push origin HEAD:main
+          else
+            echo "Snapshot unchanged, skipping commit."
+          fi
+
+  deploy-pages:
+    needs: fetch-usage
+    if: always() && (needs.fetch-usage.result == 'success' || needs.fetch-usage.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Prepare static site bundle
+        run: |
+          mkdir -p _site
+          cp index.html config.js .nojekyll _site/
+          cp -R css js data _site/
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

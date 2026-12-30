@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "uninitialized",
+  "fetchedAt": null,
+  "timezone": "Asia/Shanghai",
+  "limits": {
+    "dailyCreditLimit": null,
+    "weeklyCreditLimit": null,
+    "monthlyCreditLimit": null
+  },
+  "endpoints": {}
+}
