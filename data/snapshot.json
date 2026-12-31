@@ -1,12 +1,1748 @@
 {
   "schemaVersion": 1,
-  "status": "uninitialized",
-  "fetchedAt": null,
+  "status": "ready",
+  "fetchedAt": "2026-12-31T02:17:00.211Z",
   "timezone": "Asia/Shanghai",
   "limits": {
     "dailyCreditLimit": null,
     "weeklyCreditLimit": null,
     "monthlyCreditLimit": null
   },
-  "endpoints": {}
+  "endpoints": {
+    "models": {
+      "object": "list",
+      "data": [
+        {
+          "id": "deepseek-v4-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.33,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 0.28
+            },
+            {
+              "from": "2026-09-14",
+              "credit": 0.33
+            }
+          ],
+          "name": "DeepSeek V4 Flash",
+          "context_window": 1048576,
+          "max_output_tokens": 393216,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "high"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 393216
+        },
+        {
+          "id": "volcengine/deepseek-v4.1-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.08,
+          "credit_history": [
+            {
+              "from": "2026-10-19",
+              "credit": 0.2
+            },
+            {
+              "from": "2026-11-03",
+              "credit": 0.15
+            },
+            {
+              "from": "2026-12-15",
+              "credit": 0.08
+            }
+          ],
+          "name": "DeepSeek V4.1 Flash (Volcengine 1214)",
+          "context_window": 1048576,
+          "max_output_tokens": 393216,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "high"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 393216
+        },
+        {
+          "id": "baidu/deepseek-v4.1-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.2,
+          "credit_history": [
+            {
+              "from": "2026-11-03",
+              "credit": 0.22
+            },
+            {
+              "from": "2026-11-19",
+              "credit": 0.2
+            }
+          ],
+          "name": "DeepSeek V4.1 Flash (Baidu)",
+          "context_window": 1048576,
+          "max_output_tokens": 393216,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "high"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 393216
+        },
+        {
+          "id": "dashscope/deepseek-v4.1-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.16,
+          "credit_history": [
+            {
+              "from": "2026-11-03",
+              "credit": 0.46
+            },
+            {
+              "from": "2026-12-15",
+              "credit": 0.16
+            }
+          ],
+          "name": "DeepSeek V4.1 Flash (DashScope 1214)",
+          "context_window": 1048576,
+          "max_output_tokens": 393216,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "high"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 393216
+        },
+        {
+          "id": "tencent/deepseek-v4.1-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.07,
+          "credit_history": [
+            {
+              "from": "2026-11-09",
+              "credit": 0.16
+            },
+            {
+              "from": "2026-11-19",
+              "credit": 0.15
+            },
+            {
+              "from": "2026-12-15",
+              "credit": 0.07
+            }
+          ],
+          "name": "DeepSeek V4.1 Flash (Tencent 1214)",
+          "context_window": 1048576,
+          "max_output_tokens": 393216,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "high"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 393216
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.99,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 0.99
+            }
+          ],
+          "name": "DeepSeek V4 Pro",
+          "context_window": 1048576,
+          "max_output_tokens": 393216,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "high"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 393216
+        },
+        {
+          "id": "doubao-seed-2.1-pro",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.85,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 1.85
+            }
+          ],
+          "name": "Doubao Seed 2.1 Pro",
+          "context_window": 1048576,
+          "max_output_tokens": 262144,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 262144
+        },
+        {
+          "id": "glm-5.2",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.46,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 1.46
+            }
+          ],
+          "name": "GLM 5.2",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "glm-5.3-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.22,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 0.13
+            },
+            {
+              "from": "2026-09-14",
+              "credit": 0.22
+            }
+          ],
+          "name": "GLM 5.3 Flash",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ]
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "dashscope/glm-5.3",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.55,
+          "credit_history": [
+            {
+              "from": "2026-11-03",
+              "credit": 1.55
+            }
+          ],
+          "name": "DashScope GLM 5.3",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "volcengine/glm-5.3",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.52,
+          "credit_history": [
+            {
+              "from": "2026-11-03",
+              "credit": 1.52
+            }
+          ],
+          "name": "Volcengine GLM 5.3",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "baidu/glm-5.3",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.7,
+          "credit_history": [
+            {
+              "from": "2026-11-03",
+              "credit": 1.7
+            }
+          ],
+          "name": "Baidu GLM 5.3",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "tencent/glm-5.3",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.63,
+          "credit_history": [
+            {
+              "from": "2026-11-03",
+              "credit": 1.79
+            },
+            {
+              "from": "2026-11-19",
+              "credit": 1.63
+            }
+          ],
+          "name": "Tencent GLM 5.3",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "hy3",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.75,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 0.75
+            }
+          ],
+          "name": "Hy3",
+          "context_window": 262144,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high"
+            ],
+            "default_level": "high"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "hy4",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.7,
+          "credit_history": [
+            {
+              "from": "2026-11-19",
+              "credit": 0.7
+            }
+          ],
+          "name": "Hy4",
+          "context_window": 1048576,
+          "max_output_tokens": 65536,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "high"
+            ],
+            "default_level": "high"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "anthropic"
+          ],
+          "max_tokens": 65536
+        },
+        {
+          "id": "hy4-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.06,
+          "credit_history": [
+            {
+              "from": "2026-11-19",
+              "credit": 0.06
+            }
+          ],
+          "name": "Hy4 Flash",
+          "context_window": 1048576,
+          "max_output_tokens": 65536,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "high"
+            ],
+            "default_level": "high"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "anthropic"
+          ],
+          "max_tokens": 65536
+        },
+        {
+          "id": "kimi-k2.7-code",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.94,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 1.94
+            }
+          ],
+          "name": "Kimi K2.7 Code",
+          "context_window": 262144,
+          "max_output_tokens": 262144,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "anthropic"
+          ],
+          "max_tokens": 262144
+        },
+        {
+          "id": "kimi-k3",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 4.51,
+          "credit_history": [
+            {
+              "from": "2026-09-14",
+              "credit": 4.51
+            }
+          ],
+          "name": "Kimi K3",
+          "context_window": 1048576,
+          "max_output_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 1048576
+        },
+        {
+          "id": "tencent/kimi-k3",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 5.12,
+          "credit_history": [
+            {
+              "from": "2026-10-19",
+              "credit": 5.12
+            }
+          ],
+          "name": "Kimi K3 (Tencent)",
+          "context_window": 1048576,
+          "max_output_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 1048576
+        },
+        {
+          "id": "dashscope/kimi-k3.1-pro",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 2.88,
+          "credit_history": [
+            {
+              "from": "2026-11-09",
+              "credit": 2.88
+            }
+          ],
+          "name": "Kimi K3.1 Pro (DashScope)",
+          "context_window": 1048576,
+          "max_output_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 1048576
+        },
+        {
+          "id": "baidu/kimi-k3.1-pro",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 2.34,
+          "credit_history": [
+            {
+              "from": "2026-11-16",
+              "credit": 2.34
+            }
+          ],
+          "name": "Kimi K3.1 Pro (Baidu)",
+          "context_window": 1048576,
+          "max_output_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 1048576
+        },
+        {
+          "id": "moonshot/kimi-k3.1-pro",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 3.6,
+          "credit_history": [
+            {
+              "from": "2026-11-25",
+              "credit": 3.6
+            }
+          ],
+          "name": "Kimi K3.1 Pro (Moonshot)",
+          "context_window": 1048576,
+          "max_output_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 1048576
+        },
+        {
+          "id": "tencent/kimi-k3.1-pro",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 2.34,
+          "credit_history": [
+            {
+              "from": "2026-12-01",
+              "credit": 2.34
+            }
+          ],
+          "name": "Kimi K3.1 Pro (Tencent)",
+          "context_window": 1048576,
+          "max_output_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "anthropic"
+          ],
+          "max_tokens": 1048576
+        },
+        {
+          "id": "volcengine/kimi-k3.2-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.15,
+          "credit_history": [
+            {
+              "from": "2026-12-30",
+              "credit": 0.15
+            }
+          ],
+          "name": "Kimi K3.2 Flash (Volcengine)",
+          "context_window": 1048576,
+          "max_output_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 1048576
+        },
+        {
+          "id": "tencent/kimi-k3.2-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.1,
+          "credit_history": [
+            {
+              "from": "2026-12-30",
+              "credit": 0.1
+            }
+          ],
+          "name": "Kimi K3.2 Flash (Tencent)",
+          "context_window": 1048576,
+          "max_output_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 1048576
+        },
+        {
+          "id": "MiniMax-M3",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.47,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 1.47
+            }
+          ],
+          "name": "MiniMax-M3",
+          "context_window": 1000000,
+          "max_output_tokens": 524288,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "anthropic"
+          ],
+          "max_tokens": 524288
+        },
+        {
+          "id": "MiniMax-M3.1-Flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.24,
+          "credit_history": [
+            {
+              "from": "2026-11-09",
+              "credit": 0.24
+            }
+          ],
+          "name": "MiniMax M3.1 Flash",
+          "context_window": 1000000,
+          "max_output_tokens": 524288,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 524288
+        },
+        {
+          "id": "MiniMax-M4",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.83,
+          "credit_history": [
+            {
+              "from": "2026-12-08",
+              "credit": 0.83
+            }
+          ],
+          "name": "MiniMax-M4",
+          "context_window": 1000000,
+          "max_output_tokens": 262144,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 262144
+        },
+        {
+          "id": "qwen3.7-max",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 2.64,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 2.64
+            }
+          ],
+          "name": "Qwen3.7-Max",
+          "context_window": 1000000,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "qwen3.7-plus",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.59,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 0.59
+            }
+          ],
+          "name": "Qwen3.7-Plus",
+          "context_window": 1000000,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "qwen3.8-flash",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 0.19,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 0.19
+            }
+          ],
+          "name": "Qwen3.8-Flash",
+          "context_window": 1000000,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "qwen3.8-max",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 2.84,
+          "credit_history": [
+            {
+              "from": "2026-08-01",
+              "credit": 2.84
+            }
+          ],
+          "name": "Qwen3.8-Max",
+          "context_window": 1000000,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "qwen4-max",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.86,
+          "credit_history": [
+            {
+              "from": "2026-11-18",
+              "credit": 1.86
+            }
+          ],
+          "name": "Qwen4-Max",
+          "context_window": 1000000,
+          "max_output_tokens": 262144,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "xhigh"
+            ],
+            "default_level": "high"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 262144
+        },
+        {
+          "id": "zhipu/glm-5.3",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.9,
+          "credit_history": [
+            {
+              "from": "2026-09-14",
+              "credit": 2.77
+            },
+            {
+              "from": "2026-11-03",
+              "credit": 1.9
+            }
+          ],
+          "name": "Zhipu GLM 5.3",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ],
+            "default_level": "max"
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "baidu/glm-5.4",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 2.08,
+          "credit_history": [
+            {
+              "from": "2026-12-07",
+              "credit": 2.08
+            }
+          ],
+          "name": "Baidu GLM 5.4",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ]
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "tencent/glm-5.4",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.74,
+          "credit_history": [
+            {
+              "from": "2026-12-07",
+              "credit": 1.74
+            }
+          ],
+          "name": "Tencent GLM 5.4",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ]
+          },
+          "supported_protocols": [
+            "chat"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "zhipu/glm-5.4",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 1.94,
+          "credit_history": [
+            {
+              "from": "2026-11-25",
+              "credit": 2.02
+            },
+            {
+              "from": "2026-12-07",
+              "credit": 1.94
+            }
+          ],
+          "name": "Zhipu GLM 5.4",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ]
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        },
+        {
+          "id": "volcengine/glm-5.4",
+          "object": "model",
+          "created": 1700000000,
+          "owned_by": "APIG_Volcengine",
+          "credit": 2.16,
+          "credit_history": [
+            {
+              "from": "2026-12-01",
+              "credit": 2.07
+            },
+            {
+              "from": "2026-12-07",
+              "credit": 2.16
+            }
+          ],
+          "name": "Volcengine GLM 5.4",
+          "context_window": 1048576,
+          "max_output_tokens": 131072,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "effort": {
+            "supported_levels": [
+              "low",
+              "high",
+              "max"
+            ]
+          },
+          "api_capabilities": {
+            "anthropic_messages": {
+              "system_prompt_update": "leading-only",
+              "tool_update": "leading-only"
+            }
+          },
+          "supported_protocols": [
+            "chat",
+            "response",
+            "anthropic"
+          ],
+          "max_tokens": 131072
+        }
+      ],
+      "consumer": "api-****0544"
+    },
+    "summary": {
+      "today": {
+        "object": "usage_summary",
+        "date": "2026-12-31",
+        "timezone": "Asia/Shanghai",
+        "consumer": "api-key-z30020544",
+        "data": {
+          "req_tokens": 2471327,
+          "rsp_tokens": 36614,
+          "total_tokens": 2507941,
+          "cached_tokens": 2069248,
+          "cache_hit_rate": 0.8373,
+          "request_count": 41
+        },
+        "compare": {
+          "window": "yesterday",
+          "req_tokens": 2056271,
+          "rsp_tokens": 14284,
+          "cached_tokens": 1673792,
+          "request_count": 27
+        },
+        "as_of": 1798682460,
+        "data_freshness_sec": 300,
+        "warning": "data_stale"
+      }
+    },
+    "byModel": {
+      "today": {
+        "object": "list",
+        "window": "today",
+        "as_of": 1798682820,
+        "data": [
+          {
+            "model": "deepseek-v4-pro",
+            "req_tokens": 2222440,
+            "rsp_tokens": 31807,
+            "cached_tokens": 2064128,
+            "total_tokens": 2254247,
+            "request_count": 35,
+            "share": 0.8947,
+            "daily": [
+              {
+                "date": "2026-12-31",
+                "req_tokens": 2222440,
+                "rsp_tokens": 31807,
+                "cached_tokens": 2064128,
+                "total_tokens": 2254247,
+                "credit": 1.16113416
+              }
+            ],
+            "routes": [
+              {
+                "provider": "火山",
+                "req_tokens": 2222440,
+                "rsp_tokens": 31807,
+                "cached_tokens": 2064128,
+                "total_tokens": 2254247,
+                "request_count": 35,
+                "daily": [
+                  {
+                    "date": "2026-12-31",
+                    "req_tokens": 2222440,
+                    "rsp_tokens": 31807,
+                    "cached_tokens": 2064128,
+                    "total_tokens": 2254247
+                  }
+                ],
+                "credit": 1.16113416
+              }
+            ],
+            "provider": "火山",
+            "credit": 1.16113416
+          },
+          {
+            "model": "glm-5.4",
+            "req_tokens": 260526,
+            "rsp_tokens": 4816,
+            "cached_tokens": 5120,
+            "total_tokens": 265342,
+            "request_count": 7,
+            "share": 0.1053,
+            "daily": [
+              {
+                "date": "2026-12-31",
+                "req_tokens": 260526,
+                "rsp_tokens": 4816,
+                "cached_tokens": 5120,
+                "total_tokens": 265342,
+                "credit": 1.5411716
+              }
+            ],
+            "routes": [
+              {
+                "provider": "腾讯",
+                "req_tokens": 248887,
+                "rsp_tokens": 4807,
+                "cached_tokens": 5120,
+                "total_tokens": 253694,
+                "request_count": 6,
+                "daily": [
+                  {
+                    "date": "2026-12-31",
+                    "req_tokens": 248887,
+                    "rsp_tokens": 4807,
+                    "cached_tokens": 5120,
+                    "total_tokens": 253694
+                  }
+                ],
+                "credit": 1.4664804
+              },
+              {
+                "provider": "百度",
+                "req_tokens": 11639,
+                "rsp_tokens": 9,
+                "cached_tokens": 0,
+                "total_tokens": 11648,
+                "request_count": 1,
+                "daily": [
+                  {
+                    "date": "2026-12-31",
+                    "req_tokens": 11639,
+                    "rsp_tokens": 9,
+                    "cached_tokens": 0,
+                    "total_tokens": 11648
+                  }
+                ],
+                "credit": 0.0746912
+              }
+            ],
+            "provider": null,
+            "credit": 1.5411716
+          }
+        ]
+      }
+    },
+    "byProvider": {
+      "today": {
+        "object": "list",
+        "window": "today",
+        "as_of": 1798682520,
+        "data": [
+          {
+            "provider": "火山",
+            "req_tokens": 2222440,
+            "rsp_tokens": 31807,
+            "cached_tokens": 2064128,
+            "total_tokens": 2254247,
+            "request_count": 35,
+            "share": 0.8988
+          },
+          {
+            "provider": "腾讯",
+            "req_tokens": 248887,
+            "rsp_tokens": 4807,
+            "cached_tokens": 5120,
+            "total_tokens": 253694,
+            "request_count": 6,
+            "share": 0.1012
+          }
+        ],
+        "warning": "data_stale"
+      },
+      "week": {
+        "object": "list",
+        "window": "week",
+        "as_of": 1798683300,
+        "data": [
+          {
+            "provider": "腾讯",
+            "req_tokens": 243763986,
+            "rsp_tokens": 934394,
+            "cached_tokens": 238898944,
+            "total_tokens": 244698380,
+            "request_count": 2339,
+            "share": 0.8332
+          },
+          {
+            "provider": "百度",
+            "req_tokens": 31781040,
+            "rsp_tokens": 59714,
+            "cached_tokens": 30381824,
+            "total_tokens": 31840754,
+            "request_count": 305,
+            "share": 0.1084
+          },
+          {
+            "provider": "火山",
+            "req_tokens": 10002806,
+            "rsp_tokens": 87586,
+            "cached_tokens": 9597184,
+            "total_tokens": 10090392,
+            "request_count": 98,
+            "share": 0.0344
+          },
+          {
+            "provider": "百炼",
+            "req_tokens": 6957503,
+            "rsp_tokens": 87643,
+            "cached_tokens": 5969920,
+            "total_tokens": 7045146,
+            "request_count": 108,
+            "share": 0.024
+          }
+        ]
+      }
+    },
+    "daily": null,
+    "dailyCredit": null,
+    "hourly": null,
+    "hourlyCredit": null,
+    "performance": {
+      "24": {
+        "object": "list",
+        "hours": 24,
+        "data": [
+          {
+            "model": "deepseek-v4.1-flash",
+            "ttft_avg_ms": 463,
+            "samples_min": 1
+          },
+          {
+            "model": "deepseek-v4-pro",
+            "ttft_avg_ms": 1727.8,
+            "samples_min": 25
+          },
+          {
+            "model": "glm-5.4",
+            "ttft_avg_ms": 3480.4,
+            "samples_min": 138
+          },
+          {
+            "model": "glm-5.3",
+            "ttft_avg_ms": 3555.5,
+            "samples_min": 42
+          }
+        ]
+      }
+    }
+  }
 }
