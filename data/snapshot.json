@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "ready",
-  "fetchedAt": "2026-12-31T02:17:00.211Z",
+  "fetchedAt": "2026-12-31T02:29:46.245Z",
   "timezone": "Asia/Shanghai",
   "limits": {
     "dailyCreditLimit": null,
@@ -1710,12 +1710,572 @@
             "share": 0.024
           }
         ]
+      },
+      "month": {
+        "object": "list",
+        "window": "month",
+        "as_of": 1798684000,
+        "data": [
+          {
+            "provider": "腾讯",
+            "req_tokens": 439160765,
+            "rsp_tokens": 1861793,
+            "cached_tokens": 422396288,
+            "total_tokens": 441022558,
+            "request_count": 3541,
+            "share": 0.4066
+          },
+          {
+            "provider": "火山",
+            "req_tokens": 392527340,
+            "rsp_tokens": 3031323,
+            "cached_tokens": 363562112,
+            "total_tokens": 395558663,
+            "request_count": 5253,
+            "share": 0.3647
+          },
+          {
+            "provider": "智谱",
+            "req_tokens": 173766203,
+            "rsp_tokens": 2098407,
+            "cached_tokens": 153771392,
+            "total_tokens": 175864610,
+            "request_count": 2484,
+            "share": 0.1621
+          },
+          {
+            "provider": "百度",
+            "req_tokens": 64563569,
+            "rsp_tokens": 648193,
+            "cached_tokens": 54386944,
+            "total_tokens": 65211762,
+            "request_count": 847,
+            "share": 0.0601
+          },
+          {
+            "provider": "百炼",
+            "req_tokens": 6974622,
+            "rsp_tokens": 95356,
+            "cached_tokens": 5970432,
+            "total_tokens": 7069978,
+            "request_count": 175,
+            "share": 0.0065
+          },
+          {
+            "provider": "稀宇",
+            "req_tokens": 21972,
+            "rsp_tokens": 921,
+            "cached_tokens": 10968,
+            "total_tokens": 22893,
+            "request_count": 22,
+            "share": 0
+          },
+          {
+            "provider": "月之暗面",
+            "req_tokens": 1030,
+            "rsp_tokens": 1340,
+            "cached_tokens": 0,
+            "total_tokens": 2370,
+            "request_count": 10,
+            "share": 0
+          },
+          {
+            "provider": "unknown",
+            "req_tokens": 0,
+            "rsp_tokens": 0,
+            "cached_tokens": 0,
+            "total_tokens": 0,
+            "request_count": 119,
+            "share": 0
+          }
+        ]
       }
     },
     "daily": null,
-    "dailyCredit": null,
+    "dailyCredit": {
+      "object": "list",
+      "timezone": "Asia/Shanghai",
+      "retention_days": 31,
+      "as_of": 1798683760,
+      "data": [
+        {
+          "date": "2026-12-18",
+          "credit": 8.740297048,
+          "groups": [
+            {
+              "model": "deepseek-v4.1-flash",
+              "provider": "百度",
+              "tokens": 6353298
+            },
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 2580201
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "credit": 5.9208799999999995,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 2516466
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "date": "2026-12-21",
+          "credit": 15.114170399999997,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 8246216
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "credit": 12.1942072,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 6564323
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "credit": 11.824986059999995,
+          "groups": [
+            {
+              "model": "deepseek-v4.1-flash",
+              "provider": "火山",
+              "tokens": 16173935
+            },
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 5151611
+            },
+            {
+              "model": "deepseek-v4-flash",
+              "provider": "火山",
+              "tokens": 3320
+            },
+            {
+              "model": "glm-5.4",
+              "provider": "火山",
+              "tokens": 2738
+            },
+            {
+              "model": "glm-5.3-flash",
+              "provider": "智谱",
+              "tokens": 2658
+            },
+            {
+              "model": "qwen3.7-max",
+              "provider": "百炼",
+              "tokens": 2654
+            },
+            {
+              "model": "qwen3.7-plus",
+              "provider": "百炼",
+              "tokens": 2616
+            },
+            {
+              "model": "MiniMax-M4",
+              "provider": "稀宇",
+              "tokens": 2489
+            },
+            {
+              "model": "kimi-k3.1-pro",
+              "provider": "月之暗面",
+              "tokens": 2370
+            },
+            {
+              "model": "glm-5.4",
+              "provider": "智谱",
+              "tokens": 2204
+            },
+            {
+              "model": "doubao-seed-2.1-pro",
+              "provider": "火山",
+              "tokens": 1779
+            },
+            {
+              "model": "glm-5.2",
+              "provider": "火山",
+              "tokens": 1776
+            },
+            {
+              "model": "qwen3.8-flash",
+              "provider": "百炼",
+              "tokens": 1270
+            },
+            {
+              "model": "qwen3.8-max",
+              "provider": "百炼",
+              "tokens": 1113
+            },
+            {
+              "model": "MiniMax-M3",
+              "provider": "稀宇",
+              "tokens": 1051
+            },
+            {
+              "model": "glm-5.3",
+              "provider": "百炼",
+              "tokens": 1025
+            },
+            {
+              "model": "qwen4-max",
+              "provider": "百炼",
+              "tokens": 1018
+            },
+            {
+              "model": "deepseek-v4-pro",
+              "provider": "百度",
+              "tokens": 982
+            },
+            {
+              "model": "glm-5.3",
+              "provider": "智谱",
+              "tokens": 978
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "provider": "稀宇",
+              "tokens": 939
+            },
+            {
+              "model": "kimi-k3.1-pro",
+              "provider": "百炼",
+              "tokens": 927
+            },
+            {
+              "model": "glm-5.3",
+              "provider": "百度",
+              "tokens": 902
+            },
+            {
+              "model": "glm-5.4",
+              "provider": "百度",
+              "tokens": 874
+            },
+            {
+              "model": "kimi-k3",
+              "provider": "百度",
+              "tokens": 843
+            },
+            {
+              "model": "kimi-k3.1-pro",
+              "provider": "腾讯",
+              "tokens": 796
+            },
+            {
+              "model": "kimi-k3.1-pro",
+              "provider": "百度",
+              "tokens": 746
+            },
+            {
+              "model": "glm-5.3",
+              "provider": "火山",
+              "tokens": 734
+            },
+            {
+              "model": "glm-5.3",
+              "provider": "腾讯",
+              "tokens": 684
+            },
+            {
+              "model": "deepseek-v4-pro",
+              "provider": "火山",
+              "tokens": 598
+            },
+            {
+              "model": "hy4-flash",
+              "provider": "腾讯",
+              "tokens": 531
+            },
+            {
+              "model": "kimi-k3",
+              "provider": "腾讯",
+              "tokens": 500
+            },
+            {
+              "model": "hy4",
+              "provider": "腾讯",
+              "tokens": 391
+            },
+            {
+              "model": "hy3",
+              "provider": "腾讯",
+              "tokens": 303
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "provider": "百度",
+              "tokens": 278
+            },
+            {
+              "model": "kimi-k2.7-code",
+              "provider": "百炼",
+              "tokens": 273
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "provider": "百炼",
+              "tokens": 244
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "provider": "腾讯",
+              "tokens": 173
+            },
+            {
+              "model": "glm-5.2",
+              "provider": "百度",
+              "tokens": 138
+            },
+            {
+              "model": "glm-5.2",
+              "provider": "腾讯",
+              "tokens": 116
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "credit": 67.9624204,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 41664574
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "credit": 91.3134085,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 58145664
+            },
+            {
+              "model": "deepseek-v4-flash",
+              "provider": "火山",
+              "tokens": 42361
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "credit": 10.9474568,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 5237136
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "credit": 19.577874399999995,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 12949001
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "credit": 252.69641499999997,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 167316470
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "provider": "火山",
+              "tokens": 7427
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "credit": 35.747671839999995,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 17834446
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "provider": "百炼",
+              "tokens": 7045146
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "credit": 135.25445432000004,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 59293770
+            },
+            {
+              "model": "glm-5.3",
+              "provider": "百度",
+              "tokens": 31829106
+            },
+            {
+              "model": "deepseek-v4-pro",
+              "provider": "火山",
+              "tokens": 7827799
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "provider": "火山",
+              "tokens": 919
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "credit": 2.7023057600000002,
+          "groups": [
+            {
+              "model": "deepseek-v4-pro",
+              "provider": "火山",
+              "tokens": 2254247
+            },
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 253694
+            },
+            {
+              "model": "glm-5.4",
+              "provider": "百度",
+              "tokens": 11648
+            }
+          ]
+        }
+      ]
+    },
     "hourly": null,
-    "hourlyCredit": null,
+    "hourlyCredit": {
+      "object": "list",
+      "hours": 11,
+      "timezone": "Asia/Shanghai",
+      "as_of": 1798683960,
+      "data": [
+        {
+          "ts": 1798646400,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798650000,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798653600,
+          "credit": 0.23303544,
+          "groups": [
+            {
+              "model": "deepseek-v4-pro",
+              "provider": "火山",
+              "tokens": 418533
+            }
+          ]
+        },
+        {
+          "ts": 1798657200,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798660800,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798664400,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798668000,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798671600,
+          "credit": 0.1928964,
+          "groups": [
+            {
+              "model": "deepseek-v4-pro",
+              "provider": "火山",
+              "tokens": 304209
+            }
+          ]
+        },
+        {
+          "ts": 1798675200,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798678800,
+          "credit": 2.2016827200000004,
+          "groups": [
+            {
+              "model": "deepseek-v4-pro",
+              "provider": "火山",
+              "tokens": 1531505
+            },
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 253694
+            }
+          ]
+        },
+        {
+          "ts": 1798682400,
+          "credit": 0.0746912,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "百度",
+              "tokens": 11648
+            }
+          ]
+        }
+      ]
+    },
     "performance": {
       "24": {
         "object": "list",
