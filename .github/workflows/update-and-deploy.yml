@@ -13,6 +13,11 @@ on:
         required: false
         default: false
         type: boolean
+      missing_only:
+        description: "仅补拉当前快照中缺失的端点（如本周/本月/趋势）"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -46,6 +51,7 @@ jobs:
           WEEKLY_CREDIT_LIMIT: ${{ vars.WEEKLY_CREDIT_LIMIT }}
           MONTHLY_CREDIT_LIMIT: ${{ vars.MONTHLY_CREDIT_LIMIT }}
           SHOW_CONSUMER_ID: ${{ vars.SHOW_CONSUMER_ID }}
+          MISSING_ONLY: ${{ inputs.missing_only }}
         run: |
           if [ -z "$BLUE_GATEWAY_BASE_URL" ] || [ -z "$BLUE_API_KEY" ]; then
             echo "::warning::未配置 BLUE_GATEWAY_BASE_URL 或 BLUE_API_KEY Secret，跳过本次用量拉取。请前往 Settings -> Secrets and variables -> Actions 配置。"
