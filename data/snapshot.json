@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "ready",
-  "fetchedAt": "2027-01-01T12:44:49.268Z",
+  "fetchedAt": "2027-01-01T21:19:15.209Z",
   "timezone": "Asia/Shanghai",
   "limits": {
     "dailyCreditLimit": null,
@@ -1427,39 +1427,39 @@
     "summary": {
       "today": {
         "object": "usage_summary",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "timezone": "Asia/Shanghai",
         "consumer": "api-key-z30020544",
         "data": {
-          "req_tokens": 13129312,
-          "rsp_tokens": 71282,
-          "total_tokens": 13200594,
-          "cached_tokens": 12631168,
-          "cache_hit_rate": 0.9621,
-          "request_count": 169
+          "req_tokens": 55195698,
+          "rsp_tokens": 38944,
+          "total_tokens": 55234642,
+          "cached_tokens": 55128768,
+          "cache_hit_rate": 0.9988,
+          "request_count": 193
         },
         "compare": {
           "window": "yesterday",
-          "req_tokens": 12840072,
-          "rsp_tokens": 100114,
-          "cached_tokens": 11532224,
-          "request_count": 179
+          "req_tokens": 0,
+          "rsp_tokens": 0,
+          "cached_tokens": 0,
+          "request_count": 0
         },
-        "as_of": 1798807440,
+        "as_of": 1798838320,
         "data_freshness_sec": 300
       },
       "week": {
         "object": "usage_summary",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "timezone": "Asia/Shanghai",
         "consumer": "api-key-z30020544",
         "data": {
-          "req_tokens": 315991753,
-          "rsp_tokens": 1304110,
-          "total_tokens": 317295863,
-          "cached_tokens": 306942016,
-          "cache_hit_rate": 0.9714,
-          "request_count": 3156
+          "req_tokens": 408059293,
+          "rsp_tokens": 1426913,
+          "total_tokens": 409486206,
+          "cached_tokens": 398691520,
+          "cache_hit_rate": 0.977,
+          "request_count": 3583
         },
         "compare": {
           "window": "prev_week",
@@ -1468,21 +1468,21 @@
           "cached_tokens": 129776088,
           "request_count": 1237
         },
-        "as_of": 1798807440,
+        "as_of": 1798838320,
         "data_freshness_sec": 300
       },
       "month": {
         "object": "usage_summary",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "timezone": "Asia/Shanghai",
         "consumer": "api-key-z30020544",
         "data": {
-          "req_tokens": 13129312,
-          "rsp_tokens": 71282,
-          "total_tokens": 13200594,
-          "cached_tokens": 12631168,
-          "cache_hit_rate": 0.9621,
-          "request_count": 169
+          "req_tokens": 105196852,
+          "rsp_tokens": 194085,
+          "total_tokens": 105390937,
+          "cached_tokens": 104380672,
+          "cache_hit_rate": 0.9922,
+          "request_count": 596
         },
         "compare": {
           "window": "prev_month",
@@ -1491,7 +1491,7 @@
           "cached_tokens": 0,
           "request_count": 0
         },
-        "as_of": 1798807440,
+        "as_of": 1798838320,
         "data_freshness_sec": 300
       }
     },
@@ -1499,64 +1499,64 @@
       "today": {
         "object": "list",
         "window": "today",
-        "as_of": 1798807440,
+        "as_of": 1798838320,
         "data": [
           {
             "model": "glm-5.4",
-            "req_tokens": 13129312,
-            "rsp_tokens": 71282,
-            "cached_tokens": 12631168,
-            "total_tokens": 13200594,
-            "request_count": 169,
+            "req_tokens": 55195698,
+            "rsp_tokens": 38944,
+            "cached_tokens": 55128768,
+            "total_tokens": 55234642,
+            "request_count": 193,
             "share": 1,
             "daily": [
               {
-                "date": "2027-01-01",
-                "req_tokens": 13129312,
-                "rsp_tokens": 71282,
-                "cached_tokens": 12631168,
-                "total_tokens": 13200594,
-                "credit": 21.870368799999998
+                "date": "2027-01-02",
+                "req_tokens": 55195698,
+                "rsp_tokens": 38944,
+                "cached_tokens": 55128768,
+                "total_tokens": 55234642,
+                "credit": 78.31838559999998
               }
             ],
             "routes": [
               {
                 "provider": "腾讯",
-                "req_tokens": 13129312,
-                "rsp_tokens": 71282,
-                "cached_tokens": 12631168,
-                "total_tokens": 13200594,
-                "request_count": 169,
+                "req_tokens": 55195698,
+                "rsp_tokens": 38944,
+                "cached_tokens": 55128768,
+                "total_tokens": 55234642,
+                "request_count": 193,
                 "daily": [
                   {
-                    "date": "2027-01-01",
-                    "req_tokens": 13129312,
-                    "rsp_tokens": 71282,
-                    "cached_tokens": 12631168,
-                    "total_tokens": 13200594
+                    "date": "2027-01-02",
+                    "req_tokens": 55195698,
+                    "rsp_tokens": 38944,
+                    "cached_tokens": 55128768,
+                    "total_tokens": 55234642
                   }
                 ],
-                "credit": 21.870368799999998
+                "credit": 78.31838559999998
               }
             ],
             "provider": "腾讯",
-            "credit": 21.870368799999998
+            "credit": 78.31838559999998
           }
         ]
       },
       "week": {
         "object": "list",
         "window": "week",
-        "as_of": 1798807440,
+        "as_of": 1798838320,
         "data": [
           {
             "model": "glm-5.4",
-            "req_tokens": 261425442,
-            "rsp_tokens": 1037788,
-            "cached_tokens": 255301952,
-            "total_tokens": 262463230,
-            "request_count": 2616,
-            "share": 0.8272,
+            "req_tokens": 353472176,
+            "rsp_tokens": 1160448,
+            "cached_tokens": 347050368,
+            "total_tokens": 354632624,
+            "request_count": 3042,
+            "share": 0.866,
             "daily": [
               {
                 "date": "2026-12-28",
@@ -1592,21 +1592,29 @@
               },
               {
                 "date": "2027-01-01",
-                "req_tokens": 13129312,
-                "rsp_tokens": 71282,
-                "cached_tokens": 12631168,
-                "total_tokens": 13200594,
-                "credit": 21.870368799999998
+                "req_tokens": 49980348,
+                "rsp_tokens": 154998,
+                "cached_tokens": 49250816,
+                "total_tokens": 50135346,
+                "credit": 76.0744824
+              },
+              {
+                "date": "2027-01-02",
+                "req_tokens": 55195698,
+                "rsp_tokens": 38944,
+                "cached_tokens": 55128768,
+                "total_tokens": 55234642,
+                "credit": 78.31838559999998
               }
             ],
             "routes": [
               {
                 "provider": "腾讯",
-                "req_tokens": 261413803,
-                "rsp_tokens": 1037779,
-                "cached_tokens": 255301952,
-                "total_tokens": 262451582,
-                "request_count": 2615,
+                "req_tokens": 353460537,
+                "rsp_tokens": 1160439,
+                "cached_tokens": 347050368,
+                "total_tokens": 354620976,
+                "request_count": 3041,
                 "daily": [
                   {
                     "date": "2026-12-28",
@@ -1638,13 +1646,20 @@
                   },
                   {
                     "date": "2027-01-01",
-                    "req_tokens": 13129312,
-                    "rsp_tokens": 71282,
-                    "cached_tokens": 12631168,
-                    "total_tokens": 13200594
+                    "req_tokens": 49980348,
+                    "rsp_tokens": 154998,
+                    "cached_tokens": 49250816,
+                    "total_tokens": 50135346
+                  },
+                  {
+                    "date": "2027-01-02",
+                    "req_tokens": 55195698,
+                    "rsp_tokens": 38944,
+                    "cached_tokens": 55128768,
+                    "total_tokens": 55234642
                   }
                 ],
-                "credit": 411.9895668
+                "credit": 544.5120659999999
               },
               {
                 "provider": "百度",
@@ -1688,22 +1703,29 @@
                     "rsp_tokens": 0,
                     "cached_tokens": 0,
                     "total_tokens": 0
+                  },
+                  {
+                    "date": "2027-01-02",
+                    "req_tokens": 0,
+                    "rsp_tokens": 0,
+                    "cached_tokens": 0,
+                    "total_tokens": 0
                   }
                 ],
                 "credit": 0.0746912
               }
             ],
             "provider": null,
-            "credit": 412.06425799999994
+            "credit": 544.5867571999999
           },
           {
             "model": "glm-5.3",
-            "req_tokens": 31783231,
-            "rsp_tokens": 59765,
-            "cached_tokens": 30381824,
-            "total_tokens": 31842996,
-            "request_count": 305,
-            "share": 0.1004,
+            "req_tokens": 31804037,
+            "rsp_tokens": 59908,
+            "cached_tokens": 30382912,
+            "total_tokens": 31863945,
+            "request_count": 306,
+            "share": 0.0778,
             "daily": [
               {
                 "date": "2026-12-28",
@@ -1739,6 +1761,14 @@
               },
               {
                 "date": "2027-01-01",
+                "req_tokens": 20806,
+                "rsp_tokens": 143,
+                "cached_tokens": 1088,
+                "total_tokens": 20949,
+                "credit": 0.09015820000000001
+              },
+              {
+                "date": "2027-01-02",
                 "req_tokens": 0,
                 "rsp_tokens": 0,
                 "cached_tokens": 0,
@@ -1749,11 +1779,11 @@
             "routes": [
               {
                 "provider": "百度",
-                "req_tokens": 31783231,
-                "rsp_tokens": 59765,
-                "cached_tokens": 30381824,
-                "total_tokens": 31842996,
-                "request_count": 305,
+                "req_tokens": 31804037,
+                "rsp_tokens": 59908,
+                "cached_tokens": 30382912,
+                "total_tokens": 31863945,
+                "request_count": 306,
                 "daily": [
                   {
                     "date": "2026-12-28",
@@ -1785,17 +1815,24 @@
                   },
                   {
                     "date": "2027-01-01",
+                    "req_tokens": 20806,
+                    "rsp_tokens": 143,
+                    "cached_tokens": 1088,
+                    "total_tokens": 20949
+                  },
+                  {
+                    "date": "2027-01-02",
                     "req_tokens": 0,
                     "rsp_tokens": 0,
                     "cached_tokens": 0,
                     "total_tokens": 0
                   }
                 ],
-                "credit": 40.50657820000001
+                "credit": 40.596736400000005
               }
             ],
             "provider": "百度",
-            "credit": 40.50657820000001
+            "credit": 40.596736400000005
           },
           {
             "model": "deepseek-v4-pro",
@@ -1804,7 +1841,7 @@
             "cached_tokens": 15288320,
             "total_tokens": 15936145,
             "request_count": 123,
-            "share": 0.0502,
+            "share": 0.0389,
             "daily": [
               {
                 "date": "2026-12-28",
@@ -1840,6 +1877,14 @@
               },
               {
                 "date": "2027-01-01",
+                "req_tokens": 0,
+                "rsp_tokens": 0,
+                "cached_tokens": 0,
+                "total_tokens": 0,
+                "credit": 0
+              },
+              {
+                "date": "2027-01-02",
                 "req_tokens": 0,
                 "rsp_tokens": 0,
                 "cached_tokens": 0,
@@ -1890,6 +1935,13 @@
                     "rsp_tokens": 0,
                     "cached_tokens": 0,
                     "total_tokens": 0
+                  },
+                  {
+                    "date": "2027-01-02",
+                    "req_tokens": 0,
+                    "rsp_tokens": 0,
+                    "cached_tokens": 0,
+                    "total_tokens": 0
                   }
                 ],
                 "credit": 5.018298
@@ -1905,7 +1957,7 @@
             "cached_tokens": 5969920,
             "total_tokens": 7053492,
             "request_count": 112,
-            "share": 0.0222,
+            "share": 0.0172,
             "daily": [
               {
                 "date": "2026-12-28",
@@ -1941,6 +1993,14 @@
               },
               {
                 "date": "2027-01-01",
+                "req_tokens": 0,
+                "rsp_tokens": 0,
+                "cached_tokens": 0,
+                "total_tokens": 0,
+                "credit": 0
+              },
+              {
+                "date": "2027-01-02",
                 "req_tokens": 0,
                 "rsp_tokens": 0,
                 "cached_tokens": 0,
@@ -1991,6 +2051,13 @@
                     "rsp_tokens": 0,
                     "cached_tokens": 0,
                     "total_tokens": 0
+                  },
+                  {
+                    "date": "2027-01-02",
+                    "req_tokens": 0,
+                    "rsp_tokens": 0,
+                    "cached_tokens": 0,
+                    "total_tokens": 0
                   }
                 ],
                 "credit": 2.33208544
@@ -2037,6 +2104,13 @@
                     "rsp_tokens": 0,
                     "cached_tokens": 0,
                     "total_tokens": 0
+                  },
+                  {
+                    "date": "2027-01-02",
+                    "req_tokens": 0,
+                    "rsp_tokens": 0,
+                    "cached_tokens": 0,
+                    "total_tokens": 0
                   }
                 ],
                 "credit": 0.009255600000000001
@@ -2050,48 +2124,119 @@
       "month": {
         "object": "list",
         "window": "month",
-        "as_of": 1798807440,
+        "as_of": 1798838320,
         "data": [
           {
             "model": "glm-5.4",
-            "req_tokens": 13129312,
-            "rsp_tokens": 71282,
-            "cached_tokens": 12631168,
-            "total_tokens": 13200594,
-            "request_count": 169,
-            "share": 1,
+            "req_tokens": 105176046,
+            "rsp_tokens": 193942,
+            "cached_tokens": 104379584,
+            "total_tokens": 105369988,
+            "request_count": 595,
+            "share": 0.9998,
             "daily": [
               {
                 "date": "2027-01-01",
-                "req_tokens": 13129312,
-                "rsp_tokens": 71282,
-                "cached_tokens": 12631168,
-                "total_tokens": 13200594,
-                "credit": 21.870368799999998
+                "req_tokens": 49980348,
+                "rsp_tokens": 154998,
+                "cached_tokens": 49250816,
+                "total_tokens": 50135346,
+                "credit": 76.0744824
+              },
+              {
+                "date": "2027-01-02",
+                "req_tokens": 55195698,
+                "rsp_tokens": 38944,
+                "cached_tokens": 55128768,
+                "total_tokens": 55234642,
+                "credit": 78.31838559999998
               }
             ],
             "routes": [
               {
                 "provider": "腾讯",
-                "req_tokens": 13129312,
-                "rsp_tokens": 71282,
-                "cached_tokens": 12631168,
-                "total_tokens": 13200594,
-                "request_count": 169,
+                "req_tokens": 105176046,
+                "rsp_tokens": 193942,
+                "cached_tokens": 104379584,
+                "total_tokens": 105369988,
+                "request_count": 595,
                 "daily": [
                   {
                     "date": "2027-01-01",
-                    "req_tokens": 13129312,
-                    "rsp_tokens": 71282,
-                    "cached_tokens": 12631168,
-                    "total_tokens": 13200594
+                    "req_tokens": 49980348,
+                    "rsp_tokens": 154998,
+                    "cached_tokens": 49250816,
+                    "total_tokens": 50135346
+                  },
+                  {
+                    "date": "2027-01-02",
+                    "req_tokens": 55195698,
+                    "rsp_tokens": 38944,
+                    "cached_tokens": 55128768,
+                    "total_tokens": 55234642
                   }
                 ],
-                "credit": 21.870368799999998
+                "credit": 154.39286799999996
               }
             ],
             "provider": "腾讯",
-            "credit": 21.870368799999998
+            "credit": 154.39286799999996
+          },
+          {
+            "model": "glm-5.3",
+            "req_tokens": 20806,
+            "rsp_tokens": 143,
+            "cached_tokens": 1088,
+            "total_tokens": 20949,
+            "request_count": 1,
+            "share": 0.0002,
+            "daily": [
+              {
+                "date": "2027-01-01",
+                "req_tokens": 20806,
+                "rsp_tokens": 143,
+                "cached_tokens": 1088,
+                "total_tokens": 20949,
+                "credit": 0.09015820000000001
+              },
+              {
+                "date": "2027-01-02",
+                "req_tokens": 0,
+                "rsp_tokens": 0,
+                "cached_tokens": 0,
+                "total_tokens": 0,
+                "credit": 0
+              }
+            ],
+            "routes": [
+              {
+                "provider": "百度",
+                "req_tokens": 20806,
+                "rsp_tokens": 143,
+                "cached_tokens": 1088,
+                "total_tokens": 20949,
+                "request_count": 1,
+                "daily": [
+                  {
+                    "date": "2027-01-01",
+                    "req_tokens": 20806,
+                    "rsp_tokens": 143,
+                    "cached_tokens": 1088,
+                    "total_tokens": 20949
+                  },
+                  {
+                    "date": "2027-01-02",
+                    "req_tokens": 0,
+                    "rsp_tokens": 0,
+                    "cached_tokens": 0,
+                    "total_tokens": 0
+                  }
+                ],
+                "credit": 0.09015820000000001
+              }
+            ],
+            "provider": "百度",
+            "credit": 0.09015820000000001
           }
         ]
       }
@@ -2100,15 +2245,15 @@
       "today": {
         "object": "list",
         "window": "today",
-        "as_of": 1798807440,
+        "as_of": 1798838320,
         "data": [
           {
             "provider": "腾讯",
-            "req_tokens": 13129312,
-            "rsp_tokens": 71282,
-            "cached_tokens": 12631168,
-            "total_tokens": 13200594,
-            "request_count": 169,
+            "req_tokens": 55195698,
+            "rsp_tokens": 38944,
+            "cached_tokens": 55128768,
+            "total_tokens": 55234642,
+            "request_count": 193,
             "share": 1
           }
         ]
@@ -2116,25 +2261,25 @@
       "week": {
         "object": "list",
         "window": "week",
-        "as_of": 1798807440,
+        "as_of": 1798838320,
         "data": [
           {
             "provider": "腾讯",
-            "req_tokens": 261413803,
-            "rsp_tokens": 1037779,
-            "cached_tokens": 255301952,
-            "total_tokens": 262451582,
-            "request_count": 2615,
-            "share": 0.8272
+            "req_tokens": 353460537,
+            "rsp_tokens": 1160439,
+            "cached_tokens": 347050368,
+            "total_tokens": 354620976,
+            "request_count": 3041,
+            "share": 0.866
           },
           {
             "provider": "百度",
-            "req_tokens": 31794870,
-            "rsp_tokens": 59774,
-            "cached_tokens": 30381824,
-            "total_tokens": 31854644,
-            "request_count": 306,
-            "share": 0.1004
+            "req_tokens": 31815676,
+            "rsp_tokens": 59917,
+            "cached_tokens": 30382912,
+            "total_tokens": 31875593,
+            "request_count": 307,
+            "share": 0.0778
           },
           {
             "provider": "火山",
@@ -2143,7 +2288,7 @@
             "cached_tokens": 15288320,
             "total_tokens": 15944491,
             "request_count": 127,
-            "share": 0.0503
+            "share": 0.0389
           },
           {
             "provider": "百炼",
@@ -2152,23 +2297,32 @@
             "cached_tokens": 5969920,
             "total_tokens": 7045146,
             "request_count": 108,
-            "share": 0.0222
+            "share": 0.0172
           }
         ]
       },
       "month": {
         "object": "list",
         "window": "month",
-        "as_of": 1798807440,
+        "as_of": 1798838320,
         "data": [
           {
             "provider": "腾讯",
-            "req_tokens": 13129312,
-            "rsp_tokens": 71282,
-            "cached_tokens": 12631168,
-            "total_tokens": 13200594,
-            "request_count": 169,
-            "share": 1
+            "req_tokens": 105176046,
+            "rsp_tokens": 193942,
+            "cached_tokens": 104379584,
+            "total_tokens": 105369988,
+            "request_count": 595,
+            "share": 0.9998
+          },
+          {
+            "provider": "百度",
+            "req_tokens": 20806,
+            "rsp_tokens": 143,
+            "cached_tokens": 1088,
+            "total_tokens": 20949,
+            "request_count": 1,
+            "share": 0.0002
           }
         ]
       }
@@ -2178,15 +2332,6 @@
       "timezone": "Asia/Shanghai",
       "retention_days": 31,
       "data": [
-        {
-          "date": "2026-12-19",
-          "req_tokens": 2506622,
-          "rsp_tokens": 9844,
-          "cached_tokens": 1978368,
-          "cache_hit_rate": 0.7893,
-          "request_count": 9,
-          "complete": true
-        },
         {
           "date": "2026-12-20",
           "req_tokens": 0,
@@ -2297,11 +2442,20 @@
         },
         {
           "date": "2027-01-01",
-          "req_tokens": 13129312,
-          "rsp_tokens": 71282,
-          "cached_tokens": 12631168,
-          "cache_hit_rate": 0.9621,
-          "request_count": 169,
+          "req_tokens": 50001154,
+          "rsp_tokens": 155141,
+          "cached_tokens": 49251904,
+          "cache_hit_rate": 0.985,
+          "request_count": 403,
+          "complete": true
+        },
+        {
+          "date": "2027-01-02",
+          "req_tokens": 55195698,
+          "rsp_tokens": 38944,
+          "cached_tokens": 55128768,
+          "cache_hit_rate": 0.9988,
+          "request_count": 193,
           "complete": false
         }
       ]
@@ -2310,19 +2464,8 @@
       "object": "list",
       "timezone": "Asia/Shanghai",
       "retention_days": 31,
-      "as_of": 1798807440,
+      "as_of": 1798838320,
       "data": [
-        {
-          "date": "2026-12-19",
-          "credit": 5.9208799999999995,
-          "groups": [
-            {
-              "model": "glm-5.4",
-              "provider": "腾讯",
-              "tokens": 2516466
-            }
-          ]
-        },
         {
           "date": "2026-12-20",
           "credit": 0,
@@ -2686,12 +2829,28 @@
         },
         {
           "date": "2027-01-01",
-          "credit": 21.870368799999998,
+          "credit": 76.16464059999998,
           "groups": [
             {
               "model": "glm-5.4",
               "provider": "腾讯",
-              "tokens": 13200594
+              "tokens": 50135346
+            },
+            {
+              "model": "glm-5.3",
+              "provider": "百度",
+              "tokens": 20949
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "credit": 78.31838559999998,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 55234642
             }
           ]
         }
@@ -2699,11 +2858,43 @@
     },
     "hourly": {
       "object": "list",
-      "hours": 21,
+      "hours": 6,
       "timezone": "Asia/Shanghai",
       "data": [
         {
-          "ts": 1798732800,
+          "ts": 1798819200,
+          "req_tokens": 16491356,
+          "rsp_tokens": 13979,
+          "cached_tokens": 16468672,
+          "request_count": 64,
+          "complete": true
+        },
+        {
+          "ts": 1798822800,
+          "req_tokens": 23609908,
+          "rsp_tokens": 17437,
+          "cached_tokens": 23581888,
+          "request_count": 76,
+          "complete": true
+        },
+        {
+          "ts": 1798826400,
+          "req_tokens": 13502819,
+          "rsp_tokens": 6337,
+          "cached_tokens": 13488384,
+          "request_count": 47,
+          "complete": true
+        },
+        {
+          "ts": 1798830000,
+          "req_tokens": 1591615,
+          "rsp_tokens": 1191,
+          "cached_tokens": 1589824,
+          "request_count": 6,
+          "complete": true
+        },
+        {
+          "ts": 1798833600,
           "req_tokens": 0,
           "rsp_tokens": 0,
           "cached_tokens": 0,
@@ -2711,159 +2902,7 @@
           "complete": true
         },
         {
-          "ts": 1798736400,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798740000,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798743600,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798747200,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798750800,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798754400,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798758000,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798761600,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798765200,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798768800,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798772400,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798776000,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798779600,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798783200,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798786800,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798790400,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798794000,
-          "req_tokens": 8916841,
-          "rsp_tokens": 55697,
-          "cached_tokens": 8487168,
-          "request_count": 134,
-          "complete": true
-        },
-        {
-          "ts": 1798797600,
-          "req_tokens": 4212471,
-          "rsp_tokens": 15585,
-          "cached_tokens": 4144000,
-          "request_count": 35,
-          "complete": true
-        },
-        {
-          "ts": 1798801200,
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0,
-          "complete": true
-        },
-        {
-          "ts": 1798804800,
+          "ts": 1798837200,
           "req_tokens": 0,
           "rsp_tokens": 0,
           "cached_tokens": 0,
@@ -2874,124 +2913,61 @@
     },
     "hourlyCredit": {
       "object": "list",
-      "hours": 21,
+      "hours": 6,
       "timezone": "Asia/Shanghai",
-      "as_of": 1798807440,
+      "as_of": 1798838320,
       "data": [
         {
-          "ts": 1798732800,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798736400,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798740000,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798743600,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798747200,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798750800,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798754400,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798758000,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798761600,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798765200,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798768800,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798772400,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798776000,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798779600,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798783200,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798786800,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798790400,
-          "credit": 0,
-          "groups": []
-        },
-        {
-          "ts": 1798794000,
-          "credit": 15.379865199999998,
+          "ts": 1798819200,
+          "credit": 23.457159599999997,
           "groups": [
             {
               "model": "glm-5.4",
               "provider": "腾讯",
-              "tokens": 8972538
+              "tokens": 16505335
             }
           ]
         },
         {
-          "ts": 1798797600,
-          "credit": 6.490503599999999,
+          "ts": 1798822800,
+          "credit": 33.5133204,
           "groups": [
             {
               "model": "glm-5.4",
               "provider": "腾讯",
-              "tokens": 4228056
+              "tokens": 23627345
             }
           ]
         },
         {
-          "ts": 1798801200,
+          "ts": 1798826400,
+          "credit": 19.088778799999996,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 13509156
+            }
+          ]
+        },
+        {
+          "ts": 1798830000,
+          "credit": 2.2591267999999998,
+          "groups": [
+            {
+              "model": "glm-5.4",
+              "provider": "腾讯",
+              "tokens": 1592806
+            }
+          ]
+        },
+        {
+          "ts": 1798833600,
           "credit": 0,
           "groups": []
         },
         {
-          "ts": 1798804800,
+          "ts": 1798837200,
           "credit": 0,
           "groups": []
         }
@@ -3003,9 +2979,14 @@
         "hours": 24,
         "data": [
           {
+            "model": "glm-5.3",
+            "ttft_avg_ms": 691,
+            "samples_min": 1
+          },
+          {
             "model": "glm-5.4",
-            "ttft_avg_ms": 1751,
-            "samples_min": 36
+            "ttft_avg_ms": 2361.8,
+            "samples_min": 171
           }
         ]
       }
