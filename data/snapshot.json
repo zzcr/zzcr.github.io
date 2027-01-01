@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "ready",
-  "fetchedAt": "2026-12-31T21:51:36.748Z",
+  "fetchedAt": "2027-01-01T02:42:59.594Z",
   "timezone": "Asia/Shanghai",
   "limits": {
     "dailyCreditLimit": null,
@@ -1440,12 +1440,12 @@
         },
         "compare": {
           "window": "yesterday",
-          "req_tokens": 413298,
-          "rsp_tokens": 5235,
-          "cached_tokens": 376832,
-          "request_count": 10
+          "req_tokens": 2482966,
+          "rsp_tokens": 36623,
+          "cached_tokens": 2069248,
+          "request_count": 42
         },
-        "as_of": 1798753860,
+        "as_of": 1798771340,
         "data_freshness_sec": 300
       },
       "week": {
@@ -1463,12 +1463,12 @@
         },
         "compare": {
           "window": "prev_week",
-          "req_tokens": 77413408,
-          "rsp_tokens": 430282,
-          "cached_tokens": 73437016,
-          "request_count": 970
+          "req_tokens": 81170488,
+          "rsp_tokens": 445098,
+          "cached_tokens": 76591576,
+          "request_count": 992
         },
-        "as_of": 1798753860,
+        "as_of": 1798771340,
         "data_freshness_sec": 300
       },
       "month": {
@@ -1486,12 +1486,12 @@
         },
         "compare": {
           "window": "prev_month",
-          "req_tokens": 0,
-          "rsp_tokens": 0,
-          "cached_tokens": 0,
-          "request_count": 0
+          "req_tokens": 9556836,
+          "rsp_tokens": 98262,
+          "cached_tokens": 8572864,
+          "request_count": 144
         },
-        "as_of": 1798753860,
+        "as_of": 1798771340,
         "data_freshness_sec": 300
       }
     },
@@ -1499,13 +1499,13 @@
       "today": {
         "object": "list",
         "window": "today",
-        "as_of": 1798753860,
+        "as_of": 1798771340,
         "data": []
       },
       "week": {
         "object": "list",
         "window": "week",
-        "as_of": 1798753860,
+        "as_of": 1798771340,
         "data": [
           {
             "model": "glm-5.4",
@@ -2008,7 +2008,7 @@
       "month": {
         "object": "list",
         "window": "month",
-        "as_of": 1798753860,
+        "as_of": 1798771340,
         "data": []
       }
     },
@@ -2016,13 +2016,13 @@
       "today": {
         "object": "list",
         "window": "today",
-        "as_of": 1798753860,
+        "as_of": 1798771340,
         "data": []
       },
       "week": {
         "object": "list",
         "window": "week",
-        "as_of": 1798753860,
+        "as_of": 1798771340,
         "data": [
           {
             "provider": "腾讯",
@@ -2065,7 +2065,7 @@
       "month": {
         "object": "list",
         "window": "month",
-        "as_of": 1798753860,
+        "as_of": 1798771340,
         "data": []
       }
     },
@@ -2206,7 +2206,7 @@
       "object": "list",
       "timezone": "Asia/Shanghai",
       "retention_days": 31,
-      "as_of": 1798753860,
+      "as_of": 1798771340,
       "data": [
         {
           "date": "2026-12-19",
@@ -2589,7 +2589,7 @@
     },
     "hourly": {
       "object": "list",
-      "hours": 6,
+      "hours": 11,
       "timezone": "Asia/Shanghai",
       "data": [
         {
@@ -2634,6 +2634,46 @@
         },
         {
           "ts": 1798750800,
+          "req_tokens": 0,
+          "rsp_tokens": 0,
+          "cached_tokens": 0,
+          "request_count": 0,
+          "complete": true
+        },
+        {
+          "ts": 1798754400,
+          "req_tokens": 0,
+          "rsp_tokens": 0,
+          "cached_tokens": 0,
+          "request_count": 0,
+          "complete": true
+        },
+        {
+          "ts": 1798758000,
+          "req_tokens": 0,
+          "rsp_tokens": 0,
+          "cached_tokens": 0,
+          "request_count": 0,
+          "complete": true
+        },
+        {
+          "ts": 1798761600,
+          "req_tokens": 0,
+          "rsp_tokens": 0,
+          "cached_tokens": 0,
+          "request_count": 0,
+          "complete": true
+        },
+        {
+          "ts": 1798765200,
+          "req_tokens": 0,
+          "rsp_tokens": 0,
+          "cached_tokens": 0,
+          "request_count": 0,
+          "complete": true
+        },
+        {
+          "ts": 1798768800,
           "req_tokens": 0,
           "rsp_tokens": 0,
           "cached_tokens": 0,
@@ -2644,9 +2684,9 @@
     },
     "hourlyCredit": {
       "object": "list",
-      "hours": 6,
+      "hours": 11,
       "timezone": "Asia/Shanghai",
-      "as_of": 1798753860,
+      "as_of": 1798771340,
       "data": [
         {
           "ts": 1798732800,
@@ -2675,6 +2715,31 @@
         },
         {
           "ts": 1798750800,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798754400,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798758000,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798761600,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798765200,
+          "credit": 0,
+          "groups": []
+        },
+        {
+          "ts": 1798768800,
           "credit": 0,
           "groups": []
         }
@@ -2692,13 +2757,13 @@
           },
           {
             "model": "deepseek-v4-pro",
-            "ttft_avg_ms": 1708.2,
-            "samples_min": 16
+            "ttft_avg_ms": 1944.1,
+            "samples_min": 8
           },
           {
             "model": "glm-5.4",
-            "ttft_avg_ms": 3577.8,
-            "samples_min": 32
+            "ttft_avg_ms": 2116,
+            "samples_min": 27
           }
         ]
       }
